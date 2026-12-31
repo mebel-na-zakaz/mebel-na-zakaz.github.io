@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mebel-na-zakaz.github.io/sitemap.xml
